@@ -1,0 +1,2 @@
+try{let t=typeof window<`u`?window:e===void 0?typeof globalThis<`u`?globalThis:typeof self<`u`?self:{}:e,n=new t.Error().stack;n&&(t._sentryDebugIds=t._sentryDebugIds||{},t._sentryDebugIds[n]=`05a2d0fd-27f8-404d-8d3b-e122d1d90304`,t._sentryDebugIdIdentifier=`sentry-dbid-05a2d0fd-27f8-404d-8d3b-e122d1d90304`)}catch{}var e=globalThis||self;{let t=typeof window<`u`?window:e===void 0?typeof globalThis<`u`?globalThis:typeof self<`u`?self:{}:e;t.SENTRY_RELEASE={id:`embedded-v0.30.1`}}export{e as t};
+//# sourceMappingURL=_sentry-release-injection-file-Dxx_pLM-.js.map

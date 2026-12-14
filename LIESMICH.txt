@@ -1,0 +1,25 @@
+Senioren-App – Testversion 3.2 (Auflegen repariert, Verschlüsselung, Sprach- und Videoanruf getrennt)
+==================================================
+
+Starten
+- Im Terminal in diesem Ordner: ./start.sh   (oder: python3 -m http.server 8000)
+- Browser: http://localhost:8000  (Chrome/Chromium empfohlen)
+
+Erster Start mit einem Konto (einmalig, macht der Betreuer)
+- Hat das Konto noch keine Verschlüsselung: Die App richtet sie ein und zeigt
+  einen Wiederherstellungsschlüssel. Bitte aufschreiben.
+- Wurde das Konto schon in Element X benutzt: Die App fragt nach dem
+  Wiederherstellungsschlüssel des Kontos (Element X: Einstellungen ->
+  Verschlüsselung / Wiederherstellung). Danach gilt das Gerät als verifiziert
+  und ältere Nachrichten werden aus der Sicherung geladen.
+- Oben rechts zeigt die App: "Gerät verifiziert" oder "Gerät nicht verifiziert".
+
+Testen mit Element X
+1. Neuen Chat starten (in der App oder in Element X) – er ist verschlüsselt.
+2. Text und Sprachnachrichten in beide Richtungen.
+3. Sprachanruf ("Anrufen") und Videoanruf getrennt, in beide Richtungen (Enter = annehmen, Esc = ablehnen/auflegen).
+4. In Element X prüfen, ob das Oma-Gerät ohne Warnung als bestätigt gilt.
+
+Hinweise
+- Nur Testkonten verwenden.
+- Ordner "element-call" enthält Element Call (Element, Lizenz AGPL-3.0).
